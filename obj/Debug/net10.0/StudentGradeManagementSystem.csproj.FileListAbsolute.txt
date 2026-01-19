@@ -1,0 +1,14 @@
+C:\Users\AK\StudentGradeManagementSystem\bin\Debug\net10.0\StudentGradeManagementSystem.exe
+C:\Users\AK\StudentGradeManagementSystem\bin\Debug\net10.0\StudentGradeManagementSystem.deps.json
+C:\Users\AK\StudentGradeManagementSystem\bin\Debug\net10.0\StudentGradeManagementSystem.runtimeconfig.json
+C:\Users\AK\StudentGradeManagementSystem\bin\Debug\net10.0\StudentGradeManagementSystem.dll
+C:\Users\AK\StudentGradeManagementSystem\bin\Debug\net10.0\StudentGradeManagementSystem.pdb
+C:\Users\AK\StudentGradeManagementSystem\obj\Debug\net10.0\StudentGradeManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AK\StudentGradeManagementSystem\obj\Debug\net10.0\StudentGradeManagementSystem.AssemblyInfoInputs.cache
+C:\Users\AK\StudentGradeManagementSystem\obj\Debug\net10.0\StudentGradeManagementSystem.AssemblyInfo.cs
+C:\Users\AK\StudentGradeManagementSystem\obj\Debug\net10.0\StudentGradeManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\AK\StudentGradeManagementSystem\obj\Debug\net10.0\StudentGradeManagementSystem.dll
+C:\Users\AK\StudentGradeManagementSystem\obj\Debug\net10.0\refint\StudentGradeManagementSystem.dll
+C:\Users\AK\StudentGradeManagementSystem\obj\Debug\net10.0\StudentGradeManagementSystem.pdb
+C:\Users\AK\StudentGradeManagementSystem\obj\Debug\net10.0\StudentGradeManagementSystem.genruntimeconfig.cache
+C:\Users\AK\StudentGradeManagementSystem\obj\Debug\net10.0\ref\StudentGradeManagementSystem.dll
